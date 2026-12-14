@@ -1,0 +1,14 @@
+[theme]
+base = "light"
+primaryColor = "#1B6F69"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F7F6"
+textColor = "#172A28"
+font = "sans serif"
+baseRadius = "0.5rem"
+showWidgetBorder = true
+chartCategoricalColors = ["#1B6F69", "#65A99F", "#E0A64B", "#64748B", "#A9C6C1"]
+chartSequentialColors = ["#F3F7F6", "#D7E9E6", "#B7D9D4", "#8BC1B9", "#65A99F", "#438F86", "#1B6F69", "#145C56", "#0D4944", "#073631"]
+
+[server]
+headless = true
